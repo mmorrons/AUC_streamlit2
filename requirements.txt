@@ -1,0 +1,10 @@
+# Core app
+streamlit>=1.35
+plotly>=5.20
+pandas>=2.1
+numpy>=1.26
+openpyxl>=3.1
+
+#Optional: exact 95% CIs in the aggregated summary (otherwise the app uses a fallback)
+# Uncomment the next line if you want SciPy:
+scipy>=1.11
